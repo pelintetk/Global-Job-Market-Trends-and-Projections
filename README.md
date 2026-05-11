@@ -56,28 +56,6 @@ This notebook investigates how the global labor market has evolved over more tha
 
 ---
 
-## 🚀 Getting Started
-
-### 1. Clone the repository
-```bash
-git clone https://github.com/your-username/global-job-market-analysis.git
-cd global-job-market-analysis
-```
-
-### 2. Install dependencies
-```bash
-pip install pandas matplotlib seaborn numpy scikit-learn
-```
-
-### 3. Run the notebook
-```bash
-jupyter notebook Data_Analysis_Global_Job_Marketing_Trends.ipynb
-```
-
-> ⚠️ Make sure `disoccupazione.csv` and `occupazione.csv` are in the same directory as the notebook before running.
-
----
-
 ## 📁 Project Structure
 
 ```
